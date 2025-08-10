@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Html, CSS \u0026 ASP.Net CRUD\\NotesApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1FB9FCC3-ECBF-4305-A8AE-660F500DB35D}|NotesApi\\NotesApi.csproj|d:\\html, css \u0026 asp.net crud\\notesapi\\notesapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FB9FCC3-ECBF-4305-A8AE-660F500DB35D}|NotesApi\\NotesApi.csproj|solutionrelative:notesapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FB9FCC3-ECBF-4305-A8AE-660F500DB35D}|NotesApi\\NotesApi.csproj|d:\\html, css \u0026 asp.net crud\\notesapi\\notesapi\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FB9FCC3-ECBF-4305-A8AE-660F500DB35D}|NotesApi\\NotesApi.csproj|solutionrelative:notesapi\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FB9FCC3-ECBF-4305-A8AE-660F500DB35D}|NotesApi\\NotesApi.csproj|d:\\html, css \u0026 asp.net crud\\notesapi\\notesapi\\models\\entities\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FB9FCC3-ECBF-4305-A8AE-660F500DB35D}|NotesApi\\NotesApi.csproj|solutionrelative:notesapi\\models\\entities\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FB9FCC3-ECBF-4305-A8AE-660F500DB35D}|NotesApi\\NotesApi.csproj|d:\\html, css \u0026 asp.net crud\\notesapi\\notesapi\\data\\notesdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FB9FCC3-ECBF-4305-A8AE-660F500DB35D}|NotesApi\\NotesApi.csproj|solutionrelative:notesapi\\data\\notesdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FB9FCC3-ECBF-4305-A8AE-660F500DB35D}|NotesApi\\NotesApi.csproj|d:\\html, css \u0026 asp.net crud\\notesapi\\notesapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1FB9FCC3-ECBF-4305-A8AE-660F500DB35D}|NotesApi\\NotesApi.csproj|solutionrelative:notesapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NotesController.cs",
+              "DocumentMoniker": "D:\\Html, CSS \u0026 ASP.Net CRUD\\NotesApi\\NotesApi\\Controllers\\NotesController.cs",
+              "RelativeDocumentMoniker": "NotesApi\\Controllers\\NotesController.cs",
+              "ToolTip": "D:\\Html, CSS \u0026 ASP.Net CRUD\\NotesApi\\NotesApi\\Controllers\\NotesController.cs",
+              "RelativeToolTip": "NotesApi\\Controllers\\NotesController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowEwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T05:10:56.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Html, CSS \u0026 ASP.Net CRUD\\NotesApi\\NotesApi\\Program.cs",
+              "RelativeDocumentMoniker": "NotesApi\\Program.cs",
+              "ToolTip": "D:\\Html, CSS \u0026 ASP.Net CRUD\\NotesApi\\NotesApi\\Program.cs",
+              "RelativeToolTip": "NotesApi\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABoAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T04:59:46.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Html, CSS \u0026 ASP.Net CRUD\\NotesApi\\NotesApi\\appsettings.json",
+              "RelativeDocumentMoniker": "NotesApi\\appsettings.json",
+              "ToolTip": "D:\\Html, CSS \u0026 ASP.Net CRUD\\NotesApi\\NotesApi\\appsettings.json",
+              "RelativeToolTip": "NotesApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-06T04:58:52.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NotesDbContext.cs",
+              "DocumentMoniker": "D:\\Html, CSS \u0026 ASP.Net CRUD\\NotesApi\\NotesApi\\Data\\NotesDbContext.cs",
+              "RelativeDocumentMoniker": "NotesApi\\Data\\NotesDbContext.cs",
+              "ToolTip": "D:\\Html, CSS \u0026 ASP.Net CRUD\\NotesApi\\NotesApi\\Data\\NotesDbContext.cs",
+              "RelativeToolTip": "NotesApi\\Data\\NotesDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T17:30:20.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Note.cs",
+              "DocumentMoniker": "D:\\Html, CSS \u0026 ASP.Net CRUD\\NotesApi\\NotesApi\\Models\\Entities\\Note.cs",
+              "RelativeDocumentMoniker": "NotesApi\\Models\\Entities\\Note.cs",
+              "ToolTip": "D:\\Html, CSS \u0026 ASP.Net CRUD\\NotesApi\\NotesApi\\Models\\Entities\\Note.cs",
+              "RelativeToolTip": "NotesApi\\Models\\Entities\\Note.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T17:29:56.44Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
